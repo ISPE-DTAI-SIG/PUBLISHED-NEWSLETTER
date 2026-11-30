@@ -4,15 +4,17 @@ Quarterly newsletter for the ISPE Digital Technology and Artificial Intelligence
 
 ## Live site
 
-- **Latest issue:** https://ispe-dtai-sig.github.io/PUBLISHED-NEWSLETTER/
+- **Latest issue (Q4 2026):** https://ispe-dtai-sig.github.io/PUBLISHED-NEWSLETTER/
+- **Q4 2026 (archive):** https://ispe-dtai-sig.github.io/PUBLISHED-NEWSLETTER/q4-2026/
 - **Q2 2026 (archive):** https://ispe-dtai-sig.github.io/PUBLISHED-NEWSLETTER/q2-2026/
 
 ## Structure
 
-- `index.html` — the current/latest issue (currently Q2 2026)
+- `index.html` — the current/latest issue (currently Q4 2026)
+- `q4-2026/index.html` — permanent archived copy of the Q4 2026 issue
 - `q2-2026/index.html` — permanent archived copy of the Q2 2026 issue
 
-Each newsletter is a single self-contained HTML file (images embedded as data URIs). To publish a new issue, add it under a dated folder (e.g. `q3-2026/`) and update the root `index.html`.
+Each newsletter is a single self-contained HTML file (images embedded as data URIs). To publish a new issue, add it under a dated folder (e.g. `q1-2027/`) and update the root `index.html`.
 
 ## Updating the newsletter
 
